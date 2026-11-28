@@ -1,0 +1,32 @@
+# Bosta plugin list (signed).
+[plugin]
+id=tdb
+name=BDB TUNE
+version=2.2.0
+description=BDB TUNE
+bundle=(TDB) TUNE DE BOSTA.vst3
+file=tdb-licence-v2-2.2.0.zip
+sourceCommit=5b4cfccdae28b0b7ad91393e589d875901b1c28b
+replaces=BDB TUNE.vst3
+size=3785397
+sha256=86e1765bcde452056de7379da725f8677bdd9dd3fcfd5f2502bc9970e9cc22ba
+[plugin]
+id=pdb
+name=BDB PITCH
+version=2.3.0
+description=BDB PITCH
+bundle=BDB PITCH.vst3
+file=pdb-licence-v2-2.3.0.zip
+sourceCommit=5b4cfccdae28b0b7ad91393e589d875901b1c28b
+size=10217310
+sha256=367c627a14e91ed55191bdf928c37d242183eb70326a31d50981143c114149ad
+[plugin]
+id=mix
+name=BDB MIX
+version=1.1.0
+description=BDB MIX
+bundle=BDB MIX.vst3
+file=mix-licence-v2-1.1.0.zip
+sourceCommit=5b4cfccdae28b0b7ad91393e589d875901b1c28b
+size=3878863
+sha256=608b710ad929f200d6ad3652d281098fb756ee179471dd78a4920d8203be4f29

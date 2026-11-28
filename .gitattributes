@@ -1,1 +1,13 @@
 * -text
+catalog.txt -text
+catalog.sig -text
+launcher-catalog.txt -text
+launcher-catalog.sig -text
+catalog-v2.txt -text
+catalog-v2.sig -text
+launcher-catalog-v2.txt -text
+launcher-catalog-v2.sig -text
+revoked.txt -text
+revoked.sig -text
+cutover-manifest.txt -text
+cutover-manifest.sig -text

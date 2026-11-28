@@ -1,10 +1,10 @@
-# Bosta plugin list. It is signed: editing it by hand breaks it. Rebuild it with: TDB Keygen.exe --publish <this folder>
+# Bosta Launcher; sourceCommit=5b4cfccdae28b0b7ad91393e589d875901b1c28b
 [plugin]
 id=bosta-launcher
 name=Bosta Launcher
-version=1.4.0
+version=1.5.0
 description=launcher-self-update-v1
 bundle=Bosta Launcher.exe
-file=bosta-launcher-1.4.0.exe
-size=5690880
-sha256=1ebc77a80b89ac79bd7e9fce4a98b1f5b5c2692e7db821717e76a02bcecca2ed
+file=bosta-launcher-1.5.0.exe
+size=6135296
+sha256=e5163cf54f42a922499fd5ac9c5e698016107e35cf0d38f31132f2695a195187
