@@ -1,0 +1,42 @@
+# BDB plugin catalog v3
+[plugin]
+id=tdb
+name=BDB TUNE
+version=2.3.0
+description=BDB TUNE
+bundle=(TDB) TUNE DE BOSTA.vst3
+file=tdb-licence-v2-2.3.0.zip
+sourceCommit=12760a85b3d82e9f0b6f9771ff74aa3a9ee5e3b3
+replaces=BDB TUNE.vst3
+size=3966983
+sha256=2728c79680fa87e40657869816949c6e02c47e2541cc3e849e7fcb278b2b255d
+[plugin]
+id=pdb
+name=BDB PITCH
+version=2.4.0
+description=BDB PITCH
+bundle=BDB PITCH.vst3
+file=pdb-licence-v2-2.4.0.zip
+sourceCommit=12760a85b3d82e9f0b6f9771ff74aa3a9ee5e3b3
+size=10304780
+sha256=9dc57b9b3a63cb1b6692528c243283745b17236f8fc8c2ab26105b1e931cf538
+[plugin]
+id=mix
+name=BDB MIX
+version=1.2.0
+description=BDB MIX
+bundle=BDB MIX.vst3
+file=mix-licence-v2-1.2.0.zip
+sourceCommit=12760a85b3d82e9f0b6f9771ff74aa3a9ee5e3b3
+size=3920000
+sha256=ceaaa542268e7ceeff3bb494f88d9366371d053614b0f2af7d2717a49a184a15
+[plugin]
+id=master
+name=BDB MASTER
+version=1.0.0
+description=BDB MASTER
+bundle=BDB MASTER.vst3
+file=master-licence-v2-1.0.0.zip
+sourceCommit=12760a85b3d82e9f0b6f9771ff74aa3a9ee5e3b3
+size=2764493
+sha256=161e287bce7dd83d48ede83349b174628ed8ad9f7b947d3f59d83f7657ea775b
